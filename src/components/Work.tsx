@@ -58,7 +58,7 @@ const Work = () => {
               title: "Online Cabin Management",
               category: "Web Application",
               tools: "HTML, CSS, JavaScript, React, Supabase",
-              image: "/public/images/OnlineCabinManagement.png"
+              image: "/images/OnlineCabinManagement.png"
             },
             {
               title: "ExamNotesAI",
